@@ -1,0 +1,24 @@
+# Core Framework
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# LangChain Ecosystem
+langchain-openai>=0.0.5
+langchain-core>=0.1.0
+langchain-mongodb>=0.1.0
+langgraph>=0.0.20
+
+# MongoDB
+pymongo>=4.6.0
+motor>=3.3.0
+
+# Data Processing
+pandas>=2.0.0
+openpyxl>=3.1.0  # Required for reading Excel files (.xlsx)
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Standard library modules (included for reference but don't need installation):
+# - os, sys, re, asyncio, logging, typing, json, time
